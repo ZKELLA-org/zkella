@@ -37,7 +37,7 @@
     "circomlibjs": "^0.1.7",
     "ffjavascript": "^0.2.63",
     "pg": "^8.23.0",
-    "snarkjs": "^0.7.6"
+    "snarkjs": "^0.8.0"
   },
   "overrides": {
     "ws": "^8.22.0",
