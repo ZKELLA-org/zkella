@@ -35,7 +35,7 @@
     "@types/pg": "^8.23.1",
     "circomlib": "2.0.5",
     "circomlibjs": "^0.1.7",
-    "ffjavascript": "^0.2.63",
+    "ffjavascript": "^0.4.0",
     "pg": "^8.23.0",
     "snarkjs": "^0.7.6"
   },
